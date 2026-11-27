@@ -1,0 +1,13 @@
+{
+  "name": "bananago-ai-minecraft-companion",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Starter project for a Bedrock companion with a persistent user-authored memory file.",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js"
+  },
+  "dependencies": {
+    "bedrock-protocol": "^3.61.0"
+  }
+}

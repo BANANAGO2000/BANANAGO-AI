@@ -1,0 +1,16 @@
+{
+  "server": {
+    "host": "PUT_SERVER_ADDRESS_HERE",
+    "port": 19132,
+    "username": "BANANAGO_AI",
+    "version": "1.26.62"
+  },
+  "connection": {
+    "offline": false,
+    "profilesFolder": "./auth"
+  },
+  "ai": {
+    "enabled": false,
+    "note": "AI chat integration is not configured in this starter project."
+  }
+}
